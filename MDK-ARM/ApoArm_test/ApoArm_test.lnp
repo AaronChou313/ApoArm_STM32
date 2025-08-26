@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"apoarm_test\startup_stm32f103xb.o"
+"apoarm_test\main.o"
+"apoarm_test\gpio.o"
+"apoarm_test\tim.o"
+"apoarm_test\usart.o"
+"apoarm_test\stm32f1xx_it.o"
+"apoarm_test\stm32f1xx_hal_msp.o"
+"apoarm_test\stm32f1xx_hal_gpio_ex.o"
+"apoarm_test\stm32f1xx_hal_tim.o"
+"apoarm_test\stm32f1xx_hal_tim_ex.o"
+"apoarm_test\stm32f1xx_hal.o"
+"apoarm_test\stm32f1xx_hal_rcc.o"
+"apoarm_test\stm32f1xx_hal_rcc_ex.o"
+"apoarm_test\stm32f1xx_hal_gpio.o"
+"apoarm_test\stm32f1xx_hal_dma.o"
+"apoarm_test\stm32f1xx_hal_cortex.o"
+"apoarm_test\stm32f1xx_hal_pwr.o"
+"apoarm_test\stm32f1xx_hal_flash.o"
+"apoarm_test\stm32f1xx_hal_flash_ex.o"
+"apoarm_test\stm32f1xx_hal_exti.o"
+"apoarm_test\stm32f1xx_hal_uart.o"
+"apoarm_test\system_stm32f1xx.o"
+--strict --scatter "ApoArm_test\ApoArm_test.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ApoArm_test.map" -o ApoArm_test\ApoArm_test.axf

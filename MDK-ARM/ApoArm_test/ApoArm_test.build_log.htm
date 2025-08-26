@@ -1,0 +1,76 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.23.0.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information:  ,  , LIC=03C6R-KKIL4-8TT3P-M8M7U-ZWPZE-BJ2HQ
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.23
+Toolchain Path:  C:\software\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 4 (build 422)
+Assembler:       Armasm.exe V5.06 update 4 (build 422)
+Linker/Locator:  ArmLink.exe V5.06 update 4 (build 422)
+Library Manager: ArmAr.exe V5.06 update 4 (build 422)
+Hex Converter:   FromElf.exe V5.06 update 4 (build 422)
+CPU DLL:         SARMCM3.DLL V5.23
+Dialog DLL:      DCM.DLL V1.15.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V2.0.18.0
+Dialog DLL:      TCM.DLL V1.27.0.0
+ 
+<h2>Project:</h2>
+C:\WHU_GC\STM32F1_learning\usart\ApoArm_test\MDK-ARM\ApoArm_test.uvprojx
+Project File Date:  08/25/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 4 (build 422)', folder: 'C:\software\Keil_v5\ARM\ARMCC\Bin'
+Build target 'ApoArm_test'
+compiling main.c...
+../Core/Src/main.c(98): warning:  #223-D: function "sprintf" declared implicitly
+    sprintf(msg, "SYS_CLK: %lu, HCLK: %lu, PCLK1: %lu, PCLK2: %lu\r\n",
+../Core/Src/main.c(107): warning:  #223-D: function "sprintf" declared implicitly
+      sprintf(msg, "TIM2 State: %lu\r\n", (uint32_t)htim2.State);
+../Core/Src/main.c(147): warning:  #223-D: function "sprintf" declared implicitly
+    sprintf(debug_msg, "Start Yaw Control: target=%d, current=%d\r\n",
+../Core/Src/main.c(234): warning:  #223-D: function "sprintf" declared implicitly
+          sprintf(progress_msg, "Yaw progress: %lu/%lu ms\r\n",
+../Core/Src/main.c(307): warning:  #223-D: function "sprintf" declared implicitly
+        sprintf(heartbeat, "System alive | Yaw: %d | Arm1: %d | Arm2: %d\r\n",
+../Core/Src/main.c(370): warning:  #223-D: function "sscanf" declared implicitly
+      if (sscanf(cmd, "%hhu %hd", &id, &value) == 2) {
+../Core/Src/main.c(396): warning:  #223-D: function "sprintf" declared implicitly
+                      sprintf(msg, "ARM1: %d degrees, PWM: %lu\r\n", value, pulse);
+../Core/Src/main.c(412): warning:  #223-D: function "sprintf" declared implicitly
+                      sprintf(msg, "ARM2: %d degrees, PWM: %lu\r\n", value, pulse);
+../Core/Src/main.c(421): warning:  #1182-D: a declaration cannot have a label
+                  char msg[] = "Invalid ID\r\n";
+../Core/Src/main.c(485): warning:  #1-D: last line of file ends without a newline
+  #endif /* USE_FULL_ASSERT */
+../Core/Src/main.c: 10 warnings, 0 errors
+linking...
+Program Size: Code=11416 RO-data=584 RW-data=48 ZI-data=1808  
+FromELF: creating hex file...
+"ApoArm_test\ApoArm_test.axf" - 0 Error(s), 10 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM::CMSIS:CORE:5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_ApoArm_test
+  C:\software\Keil_v5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+  C:\software\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Build Time Elapsed:  00:00:06
+</pre>
+</body>
+</html>
